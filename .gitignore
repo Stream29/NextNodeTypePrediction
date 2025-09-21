@@ -125,3 +125,33 @@ ehthumbs.db
 Thumbs.db
 
 .claude
+
+# Project-specific ignores
+# Data and models
+resources/training_data/*.json
+resources/training_data/*.pkl
+resources/training_data/*.csv
+resources/models/*.pt
+resources/models/*.pth
+resources/models/*.onnx
+resources/exports/*
+
+# Test outputs
+test_*.json
+test_*.pkl
+test_*.pt
+test_*.onnx
+
+# Temporary demo files in root (should not exist)
+demo_*.json
+demo_*.pkl
+demo_*.pt
+*.json
+*.pkl
+*.pt
+*.onnx
+
+# Keep directory structure
+!resources/training_data/.gitkeep
+!resources/models/.gitkeep
+!resources/exports/.gitkeep
